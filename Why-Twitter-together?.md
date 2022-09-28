@@ -5,14 +5,16 @@ Twitter-together is the open-source software used by the Ethereum Classic commun
 
 ## What this project is not... ## 
 
-**This is not the "official" Twitter handle for Ethereum Classic.**
-The Ethereum Classic community rejects the creation of any "official" centralized point of information speaking for the blockchain itself or the community as a whole. 
+**This is not the "official" Twitter handle for Ethereum Classic.** 
+* The Ethereum Classic community rejects the creation of any "official" centralized point of information speaking for the blockchain itself or the community as a whole. 
 
-**This is not a platform for Ethereum Classic to endorse or certify any project, dApp, company or individual in any capacity whatsoever.**
-Announcements of projects', dApps', companies' or individuals' newsworthy contributions to the Ethereum Classic ecosystem, without any "official" approval of the entity or product, are a proper use of this information channel.
+**This is not a platform for Ethereum Classic to endorse or certify any project, dApp, company or individual in any capacity whatsoever.** 
+* Announcements of projects', dApps', companies' or individuals' newsworthy contributions to the Ethereum Classic ecosystem, without any "official" approval of the entity or product, are a proper use of this information channel.
 
-**Finally, this is not a communications channel whose content will be directed by any single group or individual.**
-Any member of the community who so desires may compose a message to be tweeted and submit it through the content contribution procedure described below. A group of volunteers will curate the submitted tweets to ensure that it complies with the communities' rules governing content. After a proposed tweet's content is reviewed and found to be in compliance by a number of curators, it is then queued and tweeted by the software automatically. Any community member can volunteer to be a curator. Any community member may be involved in proposing, discussing and adopting the rules governing content. Any community member may submit a tweet.
+**This is not a communications channel whose content will be directed by any single group or individual.** 
+* Any member of the community who so desires may compose a message to be tweeted and submit it through the content contribution procedure described below. A group of volunteers will curate the submitted tweets to ensure that it complies with the communities' rules governing content. After a proposed tweet's content is reviewed and found to be in compliance by a number of curators, it is then queued and tweeted by the software automatically. Any community member can volunteer to be a curator. Any community member may be involved in proposing, discussing and adopting the rules governing content. Any community member may submit a tweet.
 
 
-Such decentralization at the very heart of the Ethereum Classic community's management of its "ETC-branded" communications assets puts one of our core philosophies to work for all to see. **_ ETC walks it like we talk it! _**
+Such decentralization at the very heart of the Ethereum Classic community's management of its "ETC-branded" communications assets puts one of our core philosophies to work for all to see.
+
+**_ETC walks it like we talk it!_**
